@@ -13,7 +13,15 @@ An M31A extension packaging the `verification-before-completion` skill from [Jes
 m31a extensions install https://github.com/eshanized/m31a-verification-discipline
 ```
 
-Or browse and install interactively inside M31A via `/extensions explore`.
+View on the [M31A Extension Catalogue](https://m31a.tonmoyinfrastructure.org/extensions/m31a-verification-discipline) or browse interactively inside M31A via `/extensions explore`.
+
+Manage the installed extension with:
+
+```bash
+m31a extensions list
+m31a extensions update m31a-verification-discipline
+m31a extensions uninstall m31a-verification-discipline
+```
 
 ## Usage Examples
 
